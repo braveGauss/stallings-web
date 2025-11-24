@@ -1,0 +1,11 @@
+Flask==3.0.0
+Werkzeug==3.0.1
+Jinja2==3.1.3
+
+matplotlib==3.8.2
+networkx==3.2.1
+numpy==1.26.2
+ipython
+
+gunicorn==21.2.0     # optional - production server
+

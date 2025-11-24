@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated data/images and any temp outputs
+data/
+app/static/foldings_*/
+
